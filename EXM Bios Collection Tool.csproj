@@ -1,0 +1,51 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net8.0</TargetFramework>
+		<RootNamespace>EXM_Bios_Collection_Tool</RootNamespace>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<PublishSingleFile>true</PublishSingleFile>
+		<SelfContained>true</SelfContained>
+		<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+		<PublishReadyToRun>true</PublishReadyToRun>
+
+
+
+
+
+
+
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Remove="amifldrv64.sys" />
+		<None Remove="amigendrv64.sys" />
+		<None Remove="Export.bat" />
+		<None Remove="SCEWIN_64.exe" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Content Include="amifldrv64.sys">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+		<Content Include="amigendrv64.sys">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Export.bat">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+		<Content Include="SCEWIN_64.exe">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="System.Management" Version="9.0.9" />
+
+
+
+	</ItemGroup>
+
+</Project>

@@ -1,0 +1,98 @@
+{
+  "submission_info": {
+    "timestamp": "2025-09-28T14:30:22.123Z",
+    "submission_id": "EXM_20250928_143022_A7B9",
+    "tool_version": "1.0.0"
+  },
+  "motherboard": {
+    "brand": "ASUS",
+    "model": "ROG STRIX Z790-E GAMING WIFI",
+    "manufacturer": "ASUSTeK COMPUTER INC.",
+    "product_name": "ROG STRIX Z790-E GAMING WIFI",
+    "serial_number": "MB-1234567890"
+  },
+  "bios": {
+    "version": "1402",
+    "date": "08/15/2023",
+    "vendor": "American Megatrends Inc.",
+    "smbios_version": "3.5"
+  },
+  "nvram": {
+    "size_bytes": 1048576,
+    "export_successful": true,
+    "export_method": "RW-Everything",
+    "file_hash": "sha256:a1b2c3d4e5f6..."
+  },
+  "cpu": {
+    "name": "Intel(R) Core(TM) i7-13700K",
+    "manufacturer": "Intel Corporation",
+    "architecture": "x64",
+    "cores": 16,
+    "logical_processors": 24,
+    "max_clock_mhz": 5400,
+    "socket": "LGA1700"
+  },
+  "memory": {
+    "total_gb": 32,
+    "total_bytes": 34359738368,
+    "modules_count": 2,
+    "modules": [
+      {
+        "size_gb": 16,
+        "speed_mhz": 5600,
+        "manufacturer": "G.Skill",
+        "part_number": "F5-5600J3636C16G"
+      },
+      {
+        "size_gb": 16,
+        "speed_mhz": 5600,
+        "manufacturer": "G.Skill", 
+        "part_number": "F5-5600J3636C16G"
+      }
+    ]
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4080",
+    "manufacturer": "NVIDIA",
+    "memory_mb": 16384,
+    "driver_version": "546.17",
+    "pci_device_id": "VEN_10DE&DEV_2704"
+  },
+  "storage": [
+    {
+      "model": "Samsung SSD 980 PRO 1TB",
+      "type": "Fixed hard disk media",
+      "size_gb": 1000,
+      "interface": "SCSI"
+    }
+  ],
+  "system": {
+    "windows_version": "Microsoft Windows 11 Pro",
+    "build_number": "22631",
+    "version": "23H2",
+    "architecture": "x64",
+    "language": "en-US",
+    "total_memory_gb": 32
+  },
+  "display": {
+    "primary_resolution": "2560x1440",
+    "color_depth": 32,
+    "monitors_detected": 2
+  },
+  "hardware_ids": {
+    "motherboard_id": "PCI\\VEN_8086&DEV_7A23&SUBSYS_87C41043",
+    "cpu_id": "Intel64 Family 6 Model 183 Stepping 0",
+    "gpu_id": "PCI\\VEN_10DE&DEV_2704"
+  },
+  "collection_status": {
+    "motherboard": "success",
+    "bios": "success", 
+    "nvram": "success",
+    "cpu": "success",
+    "memory": "success",
+    "gpu": "success",
+    "storage": "partial",
+    "system": "success",
+    "display": "basic"
+  }
+}

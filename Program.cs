@@ -114,7 +114,7 @@ namespace EXMDataCollector
 
             // Create ZIP file
             Console.WriteLine("Creating export package...");
-            CreateExportZip();
+            CreateExportZip(nvramFileName);
 
             Console.WriteLine();
             Console.WriteLine("=== Collection Complete ===");
@@ -167,7 +167,7 @@ namespace EXMDataCollector
         }
 
 
-        private static void CreateExportZip()
+        private static void CreateExportZip(string nvramFileName)
         {
             try
             {
@@ -186,10 +186,14 @@ namespace EXMDataCollector
                         archive.CreateEntryFromFile("system-data.json", "system-data.json");
                     }
 
-                    // Add nvram.txt
-                    if (File.Exists("nvram.txt"))
+                    // Add renamed nvram file
+                    if (File.Exists(nvramFileName))
                     {
-                        archive.CreateEntryFromFile("nvram.txt", "nvram.txt");
+                        archive.CreateEntryFromFile(nvramFileName, nvramFileName);
+                    }
+                    else
+                    {
+                        Console.WriteLine($"Warning: {nvramFileName} not found, cannot add to ZIP");
                     }
                 }
 
